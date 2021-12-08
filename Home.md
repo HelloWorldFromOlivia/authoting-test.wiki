@@ -25,6 +25,7 @@ SDK 사이즈는 연동하려는 지면의 유형에 따라 상이하며, 공유
 ![](https://www.figma.com/file/m4NgNT8fZZa11cLOWNhk1x/Untitled?node-id=0%3A1)
 
 1. 네이티브 지면을 추가하세요.
+![피드 개요 화면](https://github.com/HelloWorldFromOlivia/authoting-test/issues/1#issue-1073958537)
 * 네이티브 지면을 추가하는 자세한 방법은 [네이티브 기본 설정](https://www.notion.so/Notion-O-a47930fe0ad8460b8c763ea287e9b552#d56ab042e1f646fb85d3de69df9dc33c) 토픽을 참고하세요.
 2. 원하는 기능을 구현하세요.
 ```
