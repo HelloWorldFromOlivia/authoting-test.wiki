@@ -52,7 +52,7 @@ buzzAdInterstitial.load(new InterstitialAdListener() {
 4. `CustomCtaView` 객체에 위에서 설정한 CTA View를 가져오고, `NativeAdViewBinder`에서 광고 데이터를 바인딩하세요.
 * 이 글머리 기호 텍스트는 서식 확인을 위해 추가한 글입니다.
 * 이 줄도 위와 마찬가지로, 서식 확인을 위해 추가했습니다. 
-- 서식 확인을 위해 추가한 줄입니다.
+* > 서식 확인을 위해 추가한 줄입니다.
 ```
 final NativeAdView nativeAdView = findViewById(R.id.your_native_ad_view);
 
